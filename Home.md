@@ -1,1 +1,1 @@
-Welcome to the make_friends wiki!
+Welcome to the moyeobang wiki!
