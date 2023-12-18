@@ -4,9 +4,16 @@ Welcome to the moyeobang wiki!
 * 지역별 모임 채팅 사이트
 * 23.12.12 ~ 
 * FE : 손 진, BE : 김례화
-
 ### 기획 의도
 ...
+
+### 기능 및 스택 소개
+1. FE
+* html, css, javascript, REACT
+
+2. BE
+* java, spring boot, spring security, spring data JPA, MySQL, Docker
+
 # 회의 기록
 ~~~
 23.12.12
