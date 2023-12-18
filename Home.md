@@ -14,7 +14,7 @@ Welcome to the moyeobang wiki!
 2. BE
 * java, spring boot, spring security, spring data JPA, MySQL, Docker
 
-***
+**
 
 # 회의 기록
 ~~~
