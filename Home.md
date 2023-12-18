@@ -6,8 +6,7 @@ Welcome to the moyeobang wiki!
 * FE : 손 진, BE : 김례화
 
 ### 기획 의도
-~~~
-
+...
 # 회의 기록
 > 23.12.12
 프로젝트 주제 및 기능, 스택 선정
