@@ -5,4 +5,4 @@ Welcome to the moyeobang wiki!
 
 # 회의 기록
 > 23.12.
-ㅇㅇ
+> ㅇㅇ
